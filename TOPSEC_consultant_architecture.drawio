@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net">
+<diagram name="TOPSEC Enterprise Security Architecture">
+<mxGraphModel dx="1600" dy="900" grid="1" gridSize="10">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+
+<mxCell id="internet" value="Internet" style="ellipse;fillColor=#dae8fc;fontSize=16;" vertex="1" parent="1">
+<mxGeometry x="700" y="20" width="180" height="80" as="geometry"/>
+</mxCell>
+
+<mxCell id="ddos" value="Cloud DDoS Protection" style="rounded=1;fillColor=#f8cecc;" vertex="1" parent="1">
+<mxGeometry x="700" y="120" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<mxCell id="router" value="ISP Edge Routers (HA)" style="rounded=1;fillColor=#fff2cc;" vertex="1" parent="1">
+<mxGeometry x="700" y="200" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<mxCell id="firewall" value="Next-Gen Firewall Cluster" style="rounded=1;fillColor=#f8cecc;" vertex="1" parent="1">
+<mxGeometry x="680" y="300" width="240" height="70" as="geometry"/>
+</mxCell>
+
+<mxCell id="dmz" value="DMZ
+WAF
+Web Servers
+DNS / NTP / Syslog
+Bastion Host" style="rounded=1;fillColor=#ffe6cc;" vertex="1" parent="1">
+<mxGeometry x="200" y="420" width="240" height="160" as="geometry"/>
+</mxCell>
+
+<mxCell id="users" value="User Network
+Workstations
+Laptops" style="rounded=1;fillColor=#d5e8d4;" vertex="1" parent="1">
+<mxGeometry x="480" y="420" width="240" height="160" as="geometry"/>
+</mxCell>
+
+<mxCell id="apps" value="Application Network
+App Servers
+API Servers" style="rounded=1;fillColor=#dae8fc;" vertex="1" parent="1">
+<mxGeometry x="760" y="420" width="240" height="160" as="geometry"/>
+</mxCell>
+
+<mxCell id="data" value="Data Network
+SQL Databases
+Data Storage" style="rounded=1;fillColor=#e1d5e7;" vertex="1" parent="1">
+<mxGeometry x="1040" y="420" width="240" height="160" as="geometry"/>
+</mxCell>
+
+<mxCell id="ot" value="OT / IoT Network
+SCADA
+PLCs
+IP Cameras" style="rounded=1;fillColor=#fff2cc;" vertex="1" parent="1">
+<mxGeometry x="1320" y="420" width="240" height="160" as="geometry"/>
+</mxCell>
+
+<mxCell id="backup" value="Backup Network
+Immutable Storage
+Backup Servers" style="rounded=1;fillColor=#cccccc;" vertex="1" parent="1">
+<mxGeometry x="760" y="620" width="260" height="140" as="geometry"/>
+</mxCell>
+
+<mxCell id="siem" value="SOC / Security Monitoring
+SIEM
+IDS / IPS
+Log Management" style="rounded=1;fillColor=#f8cecc;" vertex="1" parent="1">
+<mxGeometry x="420" y="620" width="260" height="140" as="geometry"/>
+</mxCell>
+
+</root>
+</mxGraphModel>
+</diagram>
+</mxfile>
